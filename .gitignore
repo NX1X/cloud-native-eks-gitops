@@ -1,0 +1,24 @@
+
+# Ignore the entire secrets directory (alternative approach)
+# secrets/
+
+# Ignore environment-specific files that might contain secrets
+*.env
+
+# Ignore any file with .secret extension
+*.secret
+
+# Ignore password.txt in db directory
+db/password.txt
+
+# Maven build output
+backend/target/
+
+# Node build/deps
+frontend/node_modules/
+frontend/build/
+# Obsidian vault config
+.obsidian/
+
+# Editor config
+.vscode/
